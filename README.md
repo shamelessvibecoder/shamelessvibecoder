@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="shameless-lab-banner.jpg" width="100%" alt="Shameless Lab cyberpunk vibecoder laboratory">
+<img src="shameless-lab-banner.jpg" width="100%" alt="Shameless Vibecoder — cyberpunk lab, dog mascot and VIBECODE EXPLORE BREAK REPEAT identity">
 
 <img src="shameless-rebel.gif" width="190" alt="Shameless Rebel, lab operator">
 
@@ -55,6 +55,12 @@ I like clean solutions in theory. In practice, the terminal is open, the coffee 
 
 ## `03 // technology_radar`
 
+<div align="center">
+
+<img src="shameless-tech-radar.svg" width="100%" alt="Shameless Lab technology radar: web, systems, homelab and areas of interest">
+
+</div>
+
 This is a map of the tools and topics I use, run into or want to explore. It is **not a claim that I have expert-level experience in every item**; some are part of my current setup, others are learning territory.
 
 <details open>
@@ -96,6 +102,12 @@ These are the rabbit holes I'm happy to fall into: understanding how systems com
 
 ## `04 // homelab_and_infrastructure`
 
+<div align="center">
+
+<img src="shameless-lab-map.svg" width="100%" alt="Conceptual map of Shameless Lab areas: web, systems, homelab and exploration">
+
+</div>
+
 The homelab is my playground for learning about the infrastructure side of technology. Linux and Windows, Proxmox, Docker, home-server services and networking are all part of the ecosystem I like to explore.
 
 I’m interested in how the pieces fit together: where services run, how they communicate, how they can be deployed and maintained, and what happens when one of them inevitably decides to have a bad day.
@@ -119,6 +131,12 @@ This section will grow as I publish more infrastructure notes, configurations, e
 ## `05 // featured_experiments`
 
 ### 🗺️ [Rutitas](https://shamelessvibecoder.github.io/rutitas/)
+
+<div align="center">
+
+<a href="https://shamelessvibecoder.github.io/rutitas/"><img src="rutitas-project-card.svg" width="100%" alt="Rutitas project card — routes, places and day-trip inspiration"></a>
+
+</div>
 
 **A web project for finding routes, places and ideas for getting out and exploring.**
 
@@ -166,6 +184,12 @@ If something here is useful, feel free to explore it, fork it, open an issue or 
 <sub>Telemetry is provided by third-party services and may occasionally be unavailable or rate-limited. Language statistics reflect detected repository source files, not a complete measure of skill.</sub>
 
 ## `08 // live_system_logs`
+
+<div align="center">
+
+<img src="shameless-rebel.gif" width="150" alt="Shameless Rebel mascot animation">
+
+</div>
 
 ```text
 [ OK ] Curiosity engine .................... RUNNING

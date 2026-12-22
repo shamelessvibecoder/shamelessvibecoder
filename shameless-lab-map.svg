@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#15132c"/></linearGradient></defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)" stroke="#273d67" stroke-width="3"/>
+<text x="42" y="58" fill="#00e5ff" font-family="monospace" font-size="27" font-weight="bold">SHAMELESS LAB // CONCEPTUAL MAP</text>
+<text x="43" y="86" fill="#9eb4d4" font-family="monospace" font-size="14">AREAS OF INTEREST & ENVIRONMENTS — NOT A LIVE NETWORK DIAGRAM</text>
+<g stroke-width="2" fill="#101d32">
+ <rect x="440" y="125" width="320" height="78" rx="14" stroke="#00d9ff"/>
+ <rect x="60" y="265" width="235" height="88" rx="14" stroke="#00d9ff"/>
+ <rect x="330" y="265" width="235" height="88" rx="14" stroke="#bd45ff"/>
+ <rect x="600" y="265" width="235" height="88" rx="14" stroke="#ff9d28"/>
+ <rect x="870" y="265" width="270" height="88" rx="14" stroke="#ff55bd"/>
+</g>
+<g font-family="monospace" text-anchor="middle">
+ <text x="600" y="158" fill="#fff" font-size="23" font-weight="bold">SHAMELESS LAB</text><text x="600" y="184" fill="#9eb4d4" font-size="14">MAKER · VIBECODER · HOMELAB</text>
+ <text x="177" y="300" fill="#00e5ff" font-size="20" font-weight="bold">WEB</text><text x="177" y="328" fill="#dce8f8" font-size="15">HTML · CSS · JS</text>
+ <text x="447" y="300" fill="#d77aff" font-size="20" font-weight="bold">SYSTEMS</text><text x="447" y="328" fill="#dce8f8" font-size="15">Linux · Windows</text>
+ <text x="717" y="300" fill="#ffb347" font-size="20" font-weight="bold">HOMELAB</text><text x="717" y="328" fill="#dce8f8" font-size="15">Proxmox · Docker</text>
+ <text x="1005" y="300" fill="#ff75c7" font-size="20" font-weight="bold">EXPLORING</text><text x="1005" y="328" fill="#dce8f8" font-size="15">Networks · DevOps · AI</text>
+</g>
+<g stroke="#4d7bba" stroke-width="3" fill="none" stroke-dasharray="8 7">
+ <path d="M600 203 V230 H177 V265"/><path d="M600 230 H447 V265"/><path d="M600 230 H717 V265"/><path d="M600 230 H1005 V265"/>
+</g>
+<text x="600" y="390" fill="#9eb4d4" text-anchor="middle" font-family="monospace" font-size="14">A WORKBENCH, NOT A CLAIM OF EXPERTISE. ALWAYS UNDER CONSTRUCTION.</text>
+</svg>

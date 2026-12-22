@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#17102b"/></linearGradient>
+ <linearGradient id="cyan" x2="1"><stop stop-color="#00d9ff"/><stop offset="1" stop-color="#3478ff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="430" rx="24" fill="url(#bg)" stroke="#273d67" stroke-width="3"/>
+<text x="42" y="58" fill="#00e5ff" font-family="monospace" font-size="27" font-weight="bold">SHAMELESS LAB // TECHNOLOGY RADAR</text>
+<text x="43" y="87" fill="#9eb4d4" font-family="monospace" font-size="14">TOOLS IN THE WORKBENCH · TOPICS ON THE RADAR · EXPERTISE LEVELS NOT IMPLIED</text>
+<g font-family="monospace" font-size="19" font-weight="bold">
+ <g><rect x="38" y="120" width="350" height="120" rx="14" fill="#101d32" stroke="#00d9ff" stroke-width="2"/><text x="62" y="153" fill="#00d9ff">01 / WEB VIBECODING</text>
+ <text x="62" y="190" fill="#fff">HTML</text><text x="162" y="190" fill="#fff">CSS</text><text x="250" y="190" fill="#fff">JavaScript</text><text x="62" y="220" fill="#8da8c8" font-size="14">VS CODE · BROWSER · WEBSITES</text></g>
+ <g><rect x="425" y="120" width="350" height="120" rx="14" fill="#101d32" stroke="#bd45ff" stroke-width="2"/><text x="449" y="153" fill="#d77aff">02 / SYSTEMS & HOMELAB</text>
+ <text x="449" y="190" fill="#fff">Linux</text><text x="548" y="190" fill="#fff">Windows</text><text x="449" y="220" fill="#8da8c8" font-size="14">PROXMOX · DOCKER · HOMESERVER</text></g>
+ <g><rect x="812" y="120" width="350" height="120" rx="14" fill="#101d32" stroke="#ff9d28" stroke-width="2"/><text x="836" y="153" fill="#ffb347">03 / RABBIT HOLES</text>
+ <text x="836" y="190" fill="#fff">Networking</text><text x="836" y="220" fill="#8da8c8" font-size="14">DEVOPS · DEVSECOPS · AI</text></g>
+</g>
+<path d="M388 180 H425 M775 180 H812" stroke="#00d9ff" stroke-width="3" stroke-dasharray="7 7" filter="url(#glow)"/>
+<rect x="38" y="278" width="1124" height="112" rx="14" fill="#0b1425" stroke="#34466d"/>
+<text x="62" y="316" fill="#00e5ff" font-family="monospace" font-size="17" font-weight="bold">LAB PHILOSOPHY</text>
+<text x="62" y="355" fill="#ffffff" font-family="monospace" font-size="25" font-weight="bold">IF IT WORKS, DON'T TOUCH IT.</text>
+<text x="690" y="355" fill="#ff55bd" font-family="monospace" font-size="19">TEMPORARY FIXES → PERMANENT FEATURES</text>
+</svg>

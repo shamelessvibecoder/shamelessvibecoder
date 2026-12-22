@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1828"/><stop offset="1" stop-color="#152a42"/></linearGradient><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffcf66"/><stop offset="1" stop-color="#ff7c54"/></linearGradient></defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)" stroke="#31517a" stroke-width="3"/>
+<circle cx="1000" cy="90" r="52" fill="url(#sun)" opacity=".95"/>
+<path d="M0 220 L170 125 L300 205 L440 105 L600 220 L760 130 L900 220 L1050 145 L1200 220 V300 H0Z" fill="#123d59"/>
+<path d="M0 250 L200 175 L360 250 L540 155 L730 250 L920 180 L1100 250 L1200 215 V300 H0Z" fill="#0c293e"/>
+<path d="M0 270 Q200 235 390 260 T800 250 T1200 258" fill="none" stroke="#00d9ff" stroke-width="4" opacity=".8"/>
+<text x="55" y="82" fill="#00e5ff" font-family="monospace" font-size="18" font-weight="bold">FEATURED EXPERIMENT / 001</text>
+<text x="55" y="155" fill="#fff" font-family="Georgia,serif" font-size="76" font-weight="bold">Rutitas</text>
+<text x="58" y="190" fill="#d7e8f7" font-family="monospace" font-size="20">DESDE SUECA · WEB PROJECT</text>
+<text x="58" y="238" fill="#b9cde3" font-family="monospace" font-size="16">Routes · Places · Day-trip inspiration</text>
+<rect x="860" y="225" width="285" height="48" rx="24" fill="#ffb347"/>
+<text x="1002" y="256" fill="#111827" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle">OPEN THE PROJECT →</text>
+</svg>
